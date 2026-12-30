@@ -1,0 +1,2 @@
+# The same line endings on every computer. The Linux collector does not run with Windows ones.
+* text=auto eol=lf

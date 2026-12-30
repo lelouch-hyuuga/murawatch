@@ -1,0 +1,22 @@
+{
+  "name": "murawatch",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Log monitoring and incident handling for many companies: collectors, detection rules, incidents and reports.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node test/dev.js",
+    "test": "node --test \"test/*.test.js\"",
+    "test:browser": "node test/browser.js"
+  },
+  "dependencies": {
+    "qrcode-generator": "^2.0.4"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}
